@@ -1,6 +1,9 @@
 📌 Proyecto Final – Sistemas Distribuidos
+
 Laura Vanessa Hernandez Garcia   Cod: 160004630
+
 Jose Danie Barreto Aguilera      Cod: 160004622
+
 Generación Distribuida de Números Primos con Microservicios, Redis y Celery
 
 Este proyecto implementa un sistema distribuido compuesto por microservicios independientes, una cola de tareas, un worker y una base de datos, cumpliendo con todos los requisitos definidos en el enunciado del proyecto final.
@@ -36,20 +39,35 @@ Cada componente corre como proceso independiente, logrando una arquitectura dist
 📁 Estructura del Proyecto
 
 primos-distribuidos/
+
 │
+
 ├── services/
+
 │   ├── new_service.py
+
 │   ├── status_service.py
+
 │   └── result_service.py
+
 │
+
 ├── worker/
+
 │   └── tasks.py
+
 │
+
 ├── db/
+
 │   └── init_db.py
+
 │
+
 ├── requirements.txt
+
 └── README.md
+
 //////////////////////////////////////////////////
 🔧 Tecnologías utilizadas
 
